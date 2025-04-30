@@ -1,4 +1,4 @@
-#Value Controlled Oscillator (VCO)
+# Value Controlled Oscillator (VCO)
 
 ## Overview
 The VCO module creates a waveform at a frequency that is relative to its control value. _riban modular_ uses a scale similar to Moog's 1V/Octave. Each whole unit (0, 1, 2, etc.) represents an octave of frequency change, centred on middle C (C4) of a piano with 440Hz tuning. This means that a CV of 0.0 will produce a frequency of 261.63 Hz (C4 on the piano scale). Frequency is higher with positive CV, e.g. 1.0 produces a frequency of 523.26 Hz whilst negative CV are lower, e.g. -1.0 produces a frequency of 130.815 Hz.
