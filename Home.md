@@ -11,3 +11,20 @@ Each panel may have input and output buttons representing audio and CV ports. By
 Pressing an output button will select the output, flash the light in its button and flash any connected inputs' buttons. Pressing the button again will deselect it. Similarly pressing an input button will select it and indicate any connected outputs. When an input (or output) is selected, pressing an output (or input) button will make a _cable_ connection between them. If a cable is already connected then it will be removed.
 
 Adjusting a knob, switch, etc. will adjust the associated parameter, e.g. VCO frequency.
+
+# Modules
+Each physical panel that is connected will create a corresponding module. The following is a list of available modules with links to the corresponding documentation.
+
+|Name|Description|Doc|
+|-|-|-|
+|MIDI|Converts MIDI to/from CV, gate, clock, etc.||
+|VCO|Value controlled oscillator||
+|Bogaudio VCF|Value controlled filter||
+|Bogaudio Noise|Noise generator||
+|Bogaudio Slew|Slew limiter||
+|Bogaudio AMRM|Ring and amplitude modulator||
+|Envelope|ADSR envelope generator||
+|Mixer|4 channel mixer||
+|Random|Sample & hold random value generator||
+|Sequencer|8 step sequencer||
+|VCA|Value controlled amplifier||
