@@ -19,6 +19,7 @@ Each physical panel that is connected will create a corresponding module. The fo
 |-|-|-|
 |MIDI|Converts MIDI to/from CV, gate, clock, etc.||
 |VCO|Value controlled oscillator|[🔗 ](VCO)|
+|Bogaudio VCO|Value controlled oscillator||
 |Bogaudio VCF|Value controlled filter||
 |Bogaudio Noise|Noise generator||
 |Bogaudio Slew|Slew limiter||
